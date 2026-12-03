@@ -30,6 +30,26 @@ window.ORIKI_NEWS = [
     "related": []
   },
   {
+    "id": "feed-622a06fa28d8",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "source": "Hugging Face",
+    "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+    "category": "NEW RELEASES",
+    "summary": "",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "related": []
+  },
+  {
+    "id": "feed-472e764eb88a",
+    "title": "Bringing dots to more people in ChatGPT",
+    "source": "OpenAI",
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "category": "MODELS",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "related": []
+  },
+  {
     "id": "feed-edd884e3eb65",
     "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
     "source": "Google DeepMind",
@@ -70,6 +90,26 @@ window.ORIKI_NEWS = [
     "related": []
   },
   {
+    "id": "feed-02a088434703",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "source": "Hugging Face",
+    "date": "Thu, 26 Nov 2026 11:37:17 GMT",
+    "category": "NEW RELEASES",
+    "summary": "",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "related": []
+  },
+  {
+    "id": "feed-c01600d41603",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "source": "Hugging Face",
+    "date": "Thu, 26 Nov 2026 00:00:00 GMT",
+    "category": "NEW RELEASES",
+    "summary": "",
+    "url": "https://huggingface.co/blog/training-swarms",
+    "related": []
+  },
+  {
     "id": "feed-0f0c1961f93e",
     "title": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
     "source": "OpenAI",
@@ -107,6 +147,16 @@ window.ORIKI_NEWS = [
     "category": "NEW RELEASES",
     "summary": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
     "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/",
+    "related": []
+  },
+  {
+    "id": "feed-211fbe8009a4",
+    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+    "source": "Hugging Face",
+    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
+    "category": "MODELS",
+    "summary": "",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
     "related": []
   },
   {
