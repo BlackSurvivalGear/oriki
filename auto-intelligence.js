@@ -133,5 +133,50 @@ window.ORIKI_AUTO_INTELLIGENCE = [
     "source": "https://huggingface.co/blog/real-world-voiceeq",
     "detectedDate": "2026-08-09",
     "slug": "real-world-voiceeq"
+  },
+  {
+    "id": "auto-02a088434703",
+    "name": "THE LLAMA.CPP BENCHMARK DASHBOARD FOR AMD RYZEN AND RADEON",
+    "provider": "Hugging Face",
+    "type": "AI Platform",
+    "category": "Auto-detected",
+    "capabilities": [],
+    "purposes": [],
+    "description": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "status": "AUTO-DETECTED",
+    "source": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "detectedDate": "2026-12-05",
+    "slug": "the-llama-cpp-benchmark-dashboard-for-amd-ryzen-"
+  },
+  {
+    "id": "auto-c01600d41603",
+    "name": "SWARMS, FLOCKS, GANGS",
+    "provider": "Hugging Face",
+    "type": "AI Platform",
+    "category": "Auto-detected",
+    "capabilities": [],
+    "purposes": [],
+    "description": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "url": "https://huggingface.co/blog/training-swarms",
+    "status": "AUTO-DETECTED",
+    "source": "https://huggingface.co/blog/training-swarms",
+    "detectedDate": "2026-12-05",
+    "slug": "swarms-flocks-gangs"
+  },
+  {
+    "id": "auto-211fbe8009a4",
+    "name": "HARNESS ADAPTERS",
+    "provider": "Hugging Face",
+    "type": "AI Platform",
+    "category": "Auto-detected",
+    "capabilities": [],
+    "purposes": [],
+    "description": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "status": "AUTO-DETECTED",
+    "source": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "detectedDate": "2026-12-05",
+    "slug": "harness-adapters"
   }
 ];
