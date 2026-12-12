@@ -133,5 +133,35 @@ window.ORIKI_AUTO_INTELLIGENCE = [
     "source": "https://huggingface.co/blog/real-world-voiceeq",
     "detectedDate": "2026-08-09",
     "slug": "real-world-voiceeq"
+  },
+  {
+    "id": "auto-a0beaac744c1",
+    "name": "GPT‑6.3 ASTRA",
+    "provider": "OpenAI",
+    "type": "AI Platform",
+    "category": "Auto-detected",
+    "capabilities": [],
+    "purposes": [],
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "status": "AUTO-DETECTED",
+    "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "detectedDate": "2026-12-12",
+    "slug": "gpt-6-3-astra"
+  },
+  {
+    "id": "auto-26005cd2c688",
+    "name": "CAN YOUR AGENT'S MEMORY FIND THE ANSWER? INTRODUCING RECALL-EVAL",
+    "provider": "Hugging Face",
+    "type": "AI Platform",
+    "category": "Auto-detected",
+    "capabilities": [],
+    "purposes": [],
+    "description": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "status": "AUTO-DETECTED",
+    "source": "https://huggingface.co/blog/recall-eval",
+    "detectedDate": "2026-12-12",
+    "slug": "can-your-agent-s-memory-find-the-answer-introduc"
   }
 ];
