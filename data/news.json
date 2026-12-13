@@ -30,6 +30,16 @@
     "related": []
   },
   {
+    "id": "feed-26005cd2c688",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "source": "Hugging Face",
+    "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+    "category": "NEW RELEASES",
+    "summary": "",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "related": []
+  },
+  {
     "id": "feed-edd884e3eb65",
     "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
     "source": "Google DeepMind",
@@ -57,6 +67,16 @@
     "category": "MODELS",
     "summary": "",
     "url": "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model/",
+    "related": []
+  },
+  {
+    "id": "feed-32a73805d662",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "source": "OpenAI",
+    "date": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "category": "NEW RELEASES",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
     "related": []
   },
   {
@@ -117,6 +137,16 @@
     "category": "MODELS",
     "summary": "Google introduces Gemini 3.5 Flash Cyber, a lightweight cybersecurity model to find and patch vulnerabilities.",
     "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber/",
+    "related": []
+  },
+  {
+    "id": "feed-a0beaac744c1",
+    "title": "Introducing GPT‑6.3 Astra",
+    "source": "OpenAI",
+    "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "category": "MODELS",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
     "related": []
   },
   {
