@@ -50,6 +50,16 @@ window.ORIKI_NEWS = [
     "related": []
   },
   {
+    "id": "feed-1c1029e3ac6a",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "source": "Hugging Face",
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "category": "NEW RELEASES",
+    "summary": "",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "related": []
+  },
+  {
     "id": "feed-9be096effcbb",
     "title": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
     "source": "Google DeepMind",
@@ -100,6 +110,26 @@ window.ORIKI_NEWS = [
     "related": []
   },
   {
+    "id": "feed-6c6bf9729b70",
+    "title": "Introducing OpenAI Voyager",
+    "source": "OpenAI",
+    "date": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "category": "NEW RELEASES",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "url": "https://openai.com/index/voyager",
+    "related": []
+  },
+  {
+    "id": "feed-996a2b0ffaad",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "source": "OpenAI",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "category": "MODELS",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "related": []
+  },
+  {
     "id": "feed-66188580349f",
     "title": "Empowering India’s next generation of innovators with ATL Saathi",
     "source": "Google DeepMind",
@@ -107,6 +137,26 @@ window.ORIKI_NEWS = [
     "category": "NEW RELEASES",
     "summary": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
     "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/",
+    "related": []
+  },
+  {
+    "id": "feed-7937d54a3be5",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "source": "OpenAI",
+    "date": "Fri, 18 Dec 2026 11:30:00 GMT",
+    "category": "RESEARCH",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "related": []
+  },
+  {
+    "id": "feed-3aeade938fba",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "source": "OpenAI",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "category": "MODELS",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
     "related": []
   },
   {
