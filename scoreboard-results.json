@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-30T11:51:33Z",
+  "updatedAt": "2026-12-31T12:17:27Z",
   "notice": "Only public benchmark values fetched from the named upstream source are included. Missing values are left missing.",
   "models": [
     {
@@ -8,7 +8,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 72.7
+        "softwareEngineering": 72.67
       },
       "sources": [
         "swebench"
@@ -40,7 +40,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 70.7
+        "softwareEngineering": 70.67
       },
       "sources": [
         "swebench"
@@ -56,7 +56,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 69.7
+        "softwareEngineering": 69.67
       },
       "sources": [
         "swebench"
@@ -72,7 +72,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 68.7
+        "softwareEngineering": 68.67
       },
       "sources": [
         "swebench"
@@ -88,7 +88,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 68.3
+        "softwareEngineering": 67.67
       },
       "sources": [
         "swebench"
@@ -104,7 +104,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 67.3
+        "softwareEngineering": 67.33
       },
       "sources": [
         "swebench"
@@ -132,11 +132,27 @@
       "url": "https://www.anthropic.com/news/claude-opus-4-5"
     },
     {
+      "name": "Gemini 3.5 Flash",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 67.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Multilingual",
+      "verified": false,
+      "oss": false,
+      "date": "2026-09-02",
+      "url": "https://ai.google.dev/gemini-api/docs/models"
+    },
+    {
       "name": "GPT 5.2 (high)",
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 66.7
+        "softwareEngineering": 66.67
       },
       "sources": [
         "swebench"
@@ -152,7 +168,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 66.3
+        "softwareEngineering": 66.33
       },
       "sources": [
         "swebench"
@@ -168,7 +184,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 64.7
+        "softwareEngineering": 64.67
       },
       "sources": [
         "swebench"
@@ -200,7 +216,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 39.7
+        "softwareEngineering": 39.67
       },
       "sources": [
         "swebench"
@@ -340,22 +356,6 @@
       "url": "https://www.autocoderover.net/"
     },
     {
-      "name": "Honeycomb",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 22.06
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Test",
-      "verified": false,
-      "oss": false,
-      "date": "2024-08-20",
-      "url": "https://honeycomb.sh/"
-    },
-    {
       "name": "Amazon Q Developer Agent (v20240719-dev)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -370,22 +370,6 @@
       "oss": false,
       "date": "2024-07-21",
       "url": "https://aws.amazon.com/q/developer/"
-    },
-    {
-      "name": "Factory Code Droid",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 19.27
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Test",
-      "verified": false,
-      "oss": false,
-      "date": "2024-06-17",
-      "url": "https://www.factory.ai/"
     },
     {
       "name": "AutoCodeRover (v20240620) + GPT 4o (2024-05-13)",
@@ -488,7 +472,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 10.51
+        "softwareEngineering": 9.29
       },
       "sources": [
         "swebench"
@@ -596,6 +580,41 @@
       "url": "https://www.swebench.com/"
     },
     {
+      "name": "Lingxi v2.0 x Minimax-m2.5",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 81.2
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2026-03-27",
+      "url": "https://github.com/lingxi-agent/Lingxi/tree/master"
+    },
+    {
+      "name": "InfCode",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 79.4
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-10-29",
+      "url": [
+        "www.tokfinity.com",
+        "https://github.com/Tokfinity/InfCode"
+      ]
+    },
+    {
       "name": "Sonar Foundation Agent + Claude 4.5 Opus",
       "provider": "Unknown",
       "country": "Unknown",
@@ -645,6 +664,22 @@
         "https://github.com/bytedance/trae-agent",
         "https://seed.bytedance.com/"
       ]
+    },
+    {
+      "name": "OpenHands + Claude Opus 4.5",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 77.6
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-11-27",
+      "url": "https://openhands.dev/"
     },
     {
       "name": "live-SWE-agent + Gemini 3 Pro Preview (2025-11-18)",
@@ -725,6 +760,22 @@
       "oss": false,
       "date": "2025-08-19",
       "url": "https://github.com/ACoder-AI/ACoder"
+    },
+    {
+      "name": "KAT-Coder + TTS",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 76.4
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-09-16",
+      "url": "https://kwaipilot.github.io/KAT-Coder/"
     },
     {
       "name": "Gemini 3 Flash (high)",
@@ -1063,7 +1114,7 @@
       "url": "https://all-hands.dev/"
     },
     {
-      "name": "GPT 5.2 (2025-12-11) (high)",
+      "name": "Gemini 3.5 Flash",
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
@@ -1075,8 +1126,8 @@
       "benchmark": "Verified",
       "verified": false,
       "oss": false,
-      "date": "2025-12-11",
-      "url": "https://platform.openai.com/docs/models/gpt-5"
+      "date": "2026-09-01",
+      "url": "https://ai.google.dev/gemini-api/docs/models"
     },
     {
       "name": "Claude 4.5 Sonnet (high)",
@@ -1223,6 +1274,22 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
     },
     {
+      "name": "Gemini 3 Pro",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 70.6
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2026-02-26",
+      "url": "https://ai.google.dev/gemini-api/docs/models"
+    },
+    {
       "name": "Refact.ai Agent",
       "provider": "Unknown",
       "country": "Unknown",
@@ -1335,22 +1402,6 @@
       "url": "https://qwenlm.github.io/blog/qwen3-coder/"
     },
     {
-      "name": "Gemini 3 Pro",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 69.6
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2026-02-26",
-      "url": "https://ai.google.dev/gemini-api/docs/models"
-    },
-    {
       "name": "GPT 5.2 (2025-12-11)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -1365,6 +1416,22 @@
       "oss": false,
       "date": "2025-12-11",
       "url": "https://platform.openai.com/docs/models/"
+    },
+    {
+      "name": "Qwen3-Coder-Next + mini-swe-agent",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 68.6
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2026-02-06",
+      "url": "https://github.com/mrguo6221/swe-bench-submission"
     },
     {
       "name": "Nemotron-CORTEXA",
@@ -1495,6 +1562,22 @@
       "url": "https://platform.openai.com/docs/models/gpt-5"
     },
     {
+      "name": "Kozuchi mini-swe-agent + Qwen3.5-27B",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 66.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2026-03-26",
+      "url": "https://marscod.github.io/kozuchi-agent-artifact/"
+    },
+    {
       "name": "OpenHands",
       "provider": "Unknown",
       "country": "Unknown",
@@ -1579,7 +1662,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 64.93
+        "softwareEngineering": 64.8
       },
       "sources": [
         "swebench"
@@ -1703,22 +1786,6 @@
       "url": "https://www.blackbox.ai/"
     },
     {
-      "name": "EPAM AI/Run Developer Agent v20250219 + Anthopic Claude 3.5 Sonnet",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 62.8
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-02-28",
-      "url": "https://www.epam.com/services/artificial-intelligence"
-    },
-    {
       "name": "SWE-agent + Claude 3.7 Sonnet w/ Review Heavy",
       "provider": "Unknown",
       "country": "Unknown",
@@ -1733,22 +1800,6 @@
       "oss": false,
       "date": "2025-02-25",
       "url": "https://github.com/SWE-agent/SWE-agent"
-    },
-    {
-      "name": "CodeStory Midwit Agent + swe-search",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 62.2
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2024-12-21",
-      "url": "https://aide.dev/"
     },
     {
       "name": "MiniMax M2",
@@ -1783,6 +1834,22 @@
       "url": "https://all-hands.dev/"
     },
     {
+      "name": "Tingly + Qwen-Plus",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 60.8
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-09-30",
+      "url": "https://tingly.dev/"
+    },
+    {
       "name": "EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct",
       "provider": "Unknown",
       "country": "Unknown",
@@ -1797,6 +1864,22 @@
       "oss": false,
       "date": "2025-09-01",
       "url": "https://github.com/sherdencooper/R2E-Gym"
+    },
+    {
+      "name": "harmony-agent + gpt-oss-20b (high reasoning)",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 60.4
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2026-03-31",
+      "url": "https://github.com/borislavmavrin/harmonyagent"
     },
     {
       "name": "Learn-by-interact",
@@ -1909,22 +1992,6 @@
       "oss": false,
       "date": "2024-12-08",
       "url": "https://gru.ai"
-    },
-    {
-      "name": "Artemis Agent v2 (2025-09-24)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 57.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-09-24",
-      "url": "https://www.turintech.ai/"
     },
     {
       "name": "SWE-Rizzo",
@@ -2071,22 +2138,6 @@
       "url": "https://www.swebench.com/"
     },
     {
-      "name": "FrogBoss-32B-2510",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 53.6
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-11-10",
-      "url": "https://microsoft.github.io/debug-gym/blog/2025/10/bug-pilot/"
-    },
-    {
       "name": "Gemini 2.5 Pro (2025-05-06)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -2101,6 +2152,22 @@
       "oss": false,
       "date": "2025-07-26",
       "url": "https://ai.google.dev/gemini-api/docs/models"
+    },
+    {
+      "name": "FrogBoss-32B-2510",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 53.6
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-11-10",
+      "url": "https://microsoft.github.io/debug-gym/blog/2025/10/bug-pilot/"
     },
     {
       "name": "CodeSweep - SWE-agent - Kimi K2 Instruct",
@@ -2119,7 +2186,7 @@
       "url": "https://codesweep.ai/"
     },
     {
-      "name": "Bracket.sh",
+      "name": "harmony-agent + gpt-oss-20b (medium reasoning)",
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
@@ -2131,8 +2198,8 @@
       "benchmark": "Verified",
       "verified": false,
       "oss": false,
-      "date": "2025-01-20",
-      "url": "https://bracket.sh/"
+      "date": "2026-03-31",
+      "url": "https://github.com/borislavmavrin/harmonyagent"
     },
     {
       "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)",
@@ -2149,22 +2216,6 @@
       "oss": false,
       "date": "2024-10-29",
       "url": "https://docs.all-hands.dev/"
-    },
-    {
-      "name": "Claude 3.7 Sonnet (20250219)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 52.8
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-07-20",
-      "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
     },
     {
       "name": "Google Jules + Gemini 2.0 Flash (v20241212-experimental)",
@@ -2277,22 +2328,6 @@
       "oss": false,
       "date": "2024-11-25",
       "url": "https://www.marscode.com/"
-    },
-    {
-      "name": "nFactorial (2024-11-05)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 49.2
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2024-11-05",
-      "url": "https://nfactorial.dev/"
     },
     {
       "name": "Tools + Claude 3.5 Sonnet (2024-10-22)",
@@ -2455,22 +2490,6 @@
       "url": "https://gru.ai"
     },
     {
-      "name": "FrogMini-14B-2510",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 45.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-11-10",
-      "url": "https://microsoft.github.io/debug-gym/blog/2025/10/bug-pilot/"
-    },
-    {
       "name": "o4-mini (2025-04-16)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -2485,6 +2504,22 @@
       "oss": false,
       "date": "2025-07-26",
       "url": "https://platform.openai.com/docs/models/o4-mini"
+    },
+    {
+      "name": "FrogMini-14B-2510",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 45.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-11-10",
+      "url": "https://microsoft.github.io/debug-gym/blog/2025/10/bug-pilot/"
     },
     {
       "name": "CodeShellAgent + Gemini 2.0 Flash (Experimental)",
@@ -2599,22 +2634,6 @@
       "url": "https://nfactorial.dev/"
     },
     {
-      "name": "ugaiforge",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 41.6
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-01-12",
-      "url": "https://www.swebench.com/"
-    },
-    {
       "name": "SWE-RL (Llama3-SWE-RL-70B + Agentless Mini) (20250226)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -2727,22 +2746,6 @@
       "url": "https://www.epam.com/services/artificial-intelligence"
     },
     {
-      "name": "GPT 4.1 (2025-04-14)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 39.58
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-07-26",
-      "url": "https://platform.openai.com/docs/models/gpt-4.1"
-    },
-    {
       "name": "Amazon Q Developer Agent (v20240719-dev)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -2791,6 +2794,22 @@
       "url": "https://autocoderover.dev/"
     },
     {
+      "name": "GPT 4.1 (2025-04-14)",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 38.4
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-07-26",
+      "url": "https://platform.openai.com/docs/models/gpt-4.1"
+    },
+    {
       "name": "Skywork-SWE-32B",
       "provider": "Unknown",
       "country": "Unknown",
@@ -2821,22 +2840,6 @@
       "oss": false,
       "date": "2025-07-25",
       "url": "https://swe-agent.com/"
-    },
-    {
-      "name": "Factory Code Droid",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 37.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2024-06-17",
-      "url": "https://www.factory.ai/"
     },
     {
       "name": "GPT 5 nano (2025-08-07) (medium)",
@@ -2903,22 +2906,6 @@
       "url": "https://masai-dev-agent.github.io/"
     },
     {
-      "name": "Artemis Agent v1 (2024-11-20)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 32.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2024-11-20",
-      "url": "https://www.turintech.ai/"
-    },
-    {
       "name": "nFactorial (2024-10-07)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -2965,38 +2952,6 @@
       "oss": false,
       "date": "2024-10-02",
       "url": "https://www.modelscope.cn/models/yingwei/Lingma-SWE-GPT (https://www.modelscope.cn/models/yingwei/Lingma-SWE-GPT-v20240925)"
-    },
-    {
-      "name": "Gemini 2.5 Flash (2025-04-17)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 28.73
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-07-26",
-      "url": "https://ai.google.dev/gemini-api/docs/models"
-    },
-    {
-      "name": "EPAM AI/Run Developer Agent + GPT4o",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 24.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2024-08-20",
-      "url": "https://www.epam.com/services/artificial-intelligence"
     },
     {
       "name": "AppMap Navie + GPT 4o (2024-05-13)",
@@ -3079,11 +3034,11 @@
       "url": "https://www.modelscope.cn/models/yingwei/Lingma-SWE-GPT"
     },
     {
-      "name": "GPT 4.1 mini (2025-04-14)",
+      "name": "Gemini 2.5 Flash (2025-04-17)",
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 23.94
+        "softwareEngineering": 24.6
       },
       "sources": [
         "swebench"
@@ -3091,8 +3046,8 @@
       "benchmark": "Verified",
       "verified": false,
       "oss": false,
-      "date": "2025-07-20",
-      "url": "https://platform.openai.com/docs/models/gpt-4.1-mini"
+      "date": "2025-07-26",
+      "url": "https://ai.google.dev/gemini-api/docs/models"
     },
     {
       "name": "SWE-agent + GPT 4o (2024-05-13)",
@@ -3127,6 +3082,22 @@
       "url": "https://mcts-refine.github.io/MCTS-Refine"
     },
     {
+      "name": "GPT 4o (2024-11-20)",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 23.2
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-07-20",
+      "url": "https://platform.openai.com/docs/models/gpt-4o"
+    },
+    {
       "name": "SWE-agent + GPT 4 (1106)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3143,27 +3114,11 @@
       "url": "https://github.com/SWE-agent/SWE-agent"
     },
     {
-      "name": "GPT 4o (2024-11-20)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 21.62
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-07-20",
-      "url": "https://platform.openai.com/docs/models/gpt-4o"
-    },
-    {
       "name": "Llama 4 Maverick Instruct",
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 21.04
+        "softwareEngineering": 21.0
       },
       "sources": [
         "swebench"
@@ -3211,7 +3166,7 @@
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 13.52
+        "softwareEngineering": 13.2
       },
       "sources": [
         "swebench"
@@ -3239,22 +3194,6 @@
       "url": "https://www.modelscope.cn/models/yingwei/Lingma-SWE-GPT"
     },
     {
-      "name": "Llama 4 Scout Instruct",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 9.06
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Verified",
-      "verified": false,
-      "oss": false,
-      "date": "2025-07-20",
-      "url": "https://www.together.ai/models/llama-4-scout"
-    },
-    {
       "name": "Qwen2.5-Coder 32B Instruct",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3269,6 +3208,22 @@
       "oss": false,
       "date": "2025-08-03",
       "url": "https://qwenlm.github.io/blog/qwen2.5-coder/"
+    },
+    {
+      "name": "Llama 4 Scout Instruct",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 8.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Verified",
+      "verified": false,
+      "oss": false,
+      "date": "2025-07-20",
+      "url": "https://www.together.ai/models/llama-4-scout"
     },
     {
       "name": "RAG + Claude 3 Opus",
@@ -3367,6 +3322,150 @@
       "url": "https://www.swebench.com/"
     },
     {
+      "name": "大兮智脑 (Daxy Brain)",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 88.67
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-09-02",
+      "url": "https://github.com/Saihai2024/swebench-daxy-brain"
+    },
+    {
+      "name": "harness9",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 88.67
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-09-13",
+      "url": "https://github.com/ZhangShenao/harness9"
+    },
+    {
+      "name": "AiWork.Code",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 74.33
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-09-08",
+      "url": "https://x4vierli.github.io/aiwork-code-swebench/"
+    },
+    {
+      "name": "Solvin (Gemini 4 Hydrogen + Neon Consult)",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 73.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-12-23",
+      "url": "https://solvin.ai"
+    },
+    {
+      "name": "Yuki + DeepSeek V4.1 Flash 1017",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 72.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-10-20",
+      "url": "https://github.com/Institute-of-Agent-Life/Yuki-SWE-bench-Lite-20261020"
+    },
+    {
+      "name": "repoagent",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 65.33
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-11-26",
+      "url": "https://github.com/Artoriazzz/RepoAgent"
+    },
+    {
+      "name": "CoreThink Agent v1.0",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 62.33
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2025-09-14",
+      "url": "https://corethink.ai"
+    },
+    {
+      "name": "CodeFuse-Agent",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 61.67
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2025-12-04",
+      "url": "https://github.com/codefuse-ai/CodeFuse-Agent"
+    },
+    {
+      "name": "Siada",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 60.67
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2025-09-29",
+      "url": "https://github.com/liauto-siada/siada-cli"
+    },
+    {
       "name": "ExpeRepair-v1.0 + Claude 4 Sonnet",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3415,6 +3514,22 @@
       "url": "https://github.com/GLEAM-Lab/KGCompass"
     },
     {
+      "name": "Daemon",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 57.67
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2026-09-23",
+      "url": "https://github.com/Kapozux/Daemon"
+    },
+    {
       "name": "SWE-agent + Claude 4 Sonnet",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3431,11 +3546,11 @@
       "url": "https://github.com/SWE-agent/SWE-agent"
     },
     {
-      "name": "Isoform",
+      "name": "Sortie-dogs v0.12.24 (GPT-6 Luna Fast Workers)",
       "provider": "Unknown",
       "country": "Unknown",
       "scores": {
-        "softwareEngineering": 35.0
+        "softwareEngineering": 56.67
       },
       "sources": [
         "swebench"
@@ -3443,8 +3558,8 @@
       "benchmark": "Lite",
       "verified": false,
       "oss": false,
-      "date": "2024-08-29",
-      "url": "https://isoform.ai"
+      "date": "2026-09-29",
+      "url": "https://github.com/zufall-upon/Sortie-dogs"
     },
     {
       "name": "SemAgent_Multi-v1.0",
@@ -3461,6 +3576,22 @@
       "oss": false,
       "date": "2025-06-25",
       "url": "https://arxiv.org/abs/2506.16650"
+    },
+    {
+      "name": "MAYA + Claude 4.5 Sonnet",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 51.67
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2025-10-09",
+      "url": "https://adya.ai/maya"
     },
     {
       "name": "Isea",
@@ -3543,22 +3674,6 @@
       "url": "https://gru.ai"
     },
     {
-      "name": "Globant Code Fixer Agent",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 48.33
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-11-27",
-      "url": "https://ai.globant.com/us-en/"
-    },
-    {
       "name": "ExpeRepair-v1.0",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3639,22 +3754,6 @@
       "url": "https://github.com/GLEAM-Lab/KGCompass"
     },
     {
-      "name": "Kodu-v1 + Claude-3.5 Sonnet (20241022)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 44.67
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-12-07",
-      "url": "https://www.kodu.ai/"
-    },
-    {
       "name": "CodeFuse-CGM",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3669,22 +3768,6 @@
       "oss": false,
       "date": "2025-03-10",
       "url": "https://github.com/codefuse-ai/CodeFuse-CGM"
-    },
-    {
-      "name": "CodeStory Aide + Mixed Models",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 43.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-07-02",
-      "url": "https://aide.dev/"
     },
     {
       "name": "Lingxi",
@@ -3847,38 +3930,6 @@
       "url": "https://github.com/aorwall/moatless-tools"
     },
     {
-      "name": "Honeycomb",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 38.33
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-08-20",
-      "url": "https://honeycomb.sh/"
-    },
-    {
-      "name": "AbanteAI MentatBot + GPT 4o (2024-05-13)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 38.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-06-27",
-      "url": "https://mentat.ai/blog/mentatbot-sota-coding-agent"
-    },
-    {
       "name": "Patched.Codes Patchwork",
       "provider": "Unknown",
       "country": "Unknown",
@@ -3957,6 +4008,22 @@
       "oss": false,
       "date": "2025-01-04",
       "url": "https://codefuse.ai/"
+    },
+    {
+      "name": "Isoform",
+      "provider": "Unknown",
+      "country": "Unknown",
+      "scores": {
+        "softwareEngineering": 35.0
+      },
+      "sources": [
+        "swebench"
+      ],
+      "benchmark": "Lite",
+      "verified": false,
+      "oss": false,
+      "date": "2024-08-29",
+      "url": "https://isoform.ai"
     },
     {
       "name": "Bytedance MarsCode Agent + GPT 4o (2024-05-13)",
@@ -4039,22 +4106,6 @@
       "url": "https://github.com/OpenAutoCoder/Agentless"
     },
     {
-      "name": "Factory Code Droid",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 31.33
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-06-17",
-      "url": "https://www.factory.ai/"
-    },
-    {
       "name": "CodeShellTester + GPT 4o (2024-05-13)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -4135,22 +4186,6 @@
       "url": "https://aigcode.net/"
     },
     {
-      "name": "Kortix AI (claude-3-5-sonnet-20241022)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 30.0
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-12-03",
-      "url": "https://www.kortix.ai/"
-    },
-    {
       "name": "Amazon Q Developer Agent (v20240719-dev)",
       "provider": "Unknown",
       "country": "Unknown",
@@ -4181,22 +4216,6 @@
       "oss": false,
       "date": "2024-08-08",
       "url": "https://github.com/ozyyshr/RepoGraph"
-    },
-    {
-      "name": "CodeR + GPT 4 (1106)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 28.33
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-06-04",
-      "url": "https://github.com/NL2Code/CodeR"
     },
     {
       "name": "reproducedRG",
@@ -4373,22 +4392,6 @@
       "oss": false,
       "date": "2025-03-06",
       "url": "https://github.com/InternLM/SWE-Fixer"
-    },
-    {
-      "name": "OpenCSG StarShip CodeGenAgent + GPT 4 (0613)",
-      "provider": "Unknown",
-      "country": "Unknown",
-      "scores": {
-        "softwareEngineering": 23.67
-      },
-      "sources": [
-        "swebench"
-      ],
-      "benchmark": "Lite",
-      "verified": false,
-      "oss": false,
-      "date": "2024-05-24",
-      "url": "https://opencsg.com/product?class=StarShip"
     },
     {
       "name": "IBM AI Agent SWE-1.0 (with open LLMs)",
